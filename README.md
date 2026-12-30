@@ -13,10 +13,10 @@
 ## 參考資料索引
 
 - [軟體正變得完全短暫、即時生成且完全個人化（Pieter Levels / @levelsio，2026-12-27）](參考資料/levelsio-ephemeral-personal-software.md) — 已同步至 Notion
-- [AI 時代不會讓過去的功力沒有意義：先讓 AI 帶你把「一」建立起來（2026-12-30）](參考資料/build-the-one-first-in-ai-era.md) — Notion 待同步
+- [AI 時代不會讓過去的功力沒有意義：先讓 AI 帶你把「一」建立起來（2026-12-30）](參考資料/build-the-one-first-in-ai-era.md) — 已同步至 Notion
 
 ## 給接手 Agent 的說明
 
-1. 目前此 Repository 同時作為資源索引與 Notion 連線不穩時的備份／草稿庫。
-2. 接手時請先確認已連線 **Notion** 插件，搜尋並閱讀 Notion 中的「後軟體時代」主頁面，以了解最新研習規劃進展。
-3. 若本 Repo 的 `參考資料/` 中有標註「Notion 待同步」的檔案，請優先補寫進 Notion 主頁對應段落。
+1. 接手前請先閱讀本 Repo 的 [`AGENTS.md`](AGENTS.md)。
+2. **Notion 是透過 MCP Server（`ServerName: "notion"`）連線，不會出現在 `<plugins>` 清單中**；請直接使用 `call_mcp_tool` 呼叫 `notion-fetch` 讀取主頁面（ID：`40e18ecbcf8d81ccb375e47d3185ce29`），不要因為 `<plugins>` 裡沒有 Notion 就要求使用者重新連線。
+3. 目前此 Repository 同時作為資源索引與專案筆記庫；若 `參考資料/` 中有標註「Notion 待同步」的檔案，請優先補寫進 Notion 主頁對應段落。
