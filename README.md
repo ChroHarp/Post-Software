@@ -13,6 +13,7 @@
 ## 參考資料索引
 
 - [軟體正變得完全短暫、即時生成且完全個人化（Pieter Levels / @levelsio，2026-12-27）](參考資料/levelsio-ephemeral-personal-software.md) — 已同步至 Notion
+- [AI 時代不會讓過去的功力沒有意義：先讓 AI 帶你把「一」建立起來（2026-12-30）](參考資料/build-the-one-first-in-ai-era.md) — Notion 待同步
 
 ## 給接手 Agent 的說明
 
