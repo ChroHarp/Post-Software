@@ -52,4 +52,4 @@
 ## 同步狀態
 
 - GitHub Repo：已收錄（本檔）
-- Notion 頁面：已同步至「後軟體時代：人人都能開發自己的工具｜研習專案 → 參考資料」（2026-12-28）
+- Notion 頁面：已同步至「後軟體時代：人人都能開發自己的工具｜研習專案 → 參考資料」，完整內容已建立為 Notion 子頁面：[軟體正變得完全短暫、即時生成且完全個人化（Pieter Levels / @levelsio）](https://app.notion.com/p/44918ecbcf8d81c1b2a7cdeeac0be471)（2027-01-02）

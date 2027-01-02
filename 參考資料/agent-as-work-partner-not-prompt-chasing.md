@@ -46,4 +46,4 @@
 ## 同步狀態
 
 - GitHub Repo：已收錄（本檔）
-- Notion 頁面：Notion 待同步（本次呼叫 Notion MCP 初始化時回傳 `CredentialService returned DEADLINE_EXCEEDED` 暫時性逾時，待服務恢復後補寫至「後軟體時代：人人都能開發自己的工具｜研習專案」）
+- Notion 頁面：已同步至「後軟體時代：人人都能開發自己的工具｜研習專案 → 核心教學目標與共作模式構想」，完整內容已建立為 Notion 子頁面：[不用追逐「精準提示詞」：把 Agent 當成真正的工作夥伴來溝通](https://app.notion.com/p/44918ecbcf8d81aab006cf8d8350796b)（2027-01-02）

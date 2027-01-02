@@ -12,11 +12,11 @@
 
 ## 參考資料索引
 
-- [軟體正變得完全短暫、即時生成且完全個人化（Pieter Levels / @levelsio，2026-12-27）](參考資料/levelsio-ephemeral-personal-software.md) — 已同步至 Notion
-- [AI 時代不會讓過去的功力沒有意義：先讓 AI 帶你把「一」建立起來（2026-12-30）](參考資料/build-the-one-first-in-ai-era.md) — 已同步至 Notion
+- [軟體正變得完全短暫、即時生成且完全個人化（Pieter Levels / @levelsio，2026-12-27）](參考資料/levelsio-ephemeral-personal-software.md) — 已同步至 Notion（含完整子頁面）
+- [AI 時代不會讓過去的功力沒有意義：先讓 AI 帶你把「一」建立起來（2026-12-30）](參考資料/build-the-one-first-in-ai-era.md) — 已同步至 Notion（含完整子頁面）
 - [開發專案目錄新增案例（2026-12-31）](參考資料/2026-12-31-project-catalog.md) — 已同步至 Notion，僅收錄講師確認的 10 個案例
 - [教師案例指南｜從讀資料、討論到試作（2026-12-31）](參考資料/2026-12-31-case-study-prompts.md) — 已同步至 Notion，10 個案例，含數學式與動態幾何、作品集建站、Word 講義排版與校樣
-- [不用追逐「精準提示詞」：把 Agent 當成真正的工作夥伴來溝通（2027-01-02）](參考資料/agent-as-work-partner-not-prompt-chasing.md) — Notion 待同步
+- [不用追逐「精準提示詞」：把 Agent 當成真正的工作夥伴來溝通（2027-01-02）](參考資料/agent-as-work-partner-not-prompt-chasing.md) — 已同步至 Notion（含完整子頁面）
 
 ## 給接手 Agent 的說明
 
