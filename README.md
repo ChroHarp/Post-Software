@@ -17,7 +17,7 @@
 - [開發專案目錄新增案例（2026-12-31）](參考資料/2026-12-31-project-catalog.md) — 已同步至 Notion，僅收錄講師確認的 10 個案例
 - [教師案例指南｜從讀資料、討論到試作（2026-12-31）](參考資料/2026-12-31-case-study-prompts.md) — 已同步至 Notion，10 個案例，含數學式與動態幾何、作品集建站、Word 講義排版與校樣
 - [不用追逐「精準提示詞」：把 Agent 當成真正的工作夥伴來溝通（2027-01-02）](參考資料/agent-as-work-partner-not-prompt-chasing.md) — 已同步至 Notion（含完整子頁面）
-- [《後軟體時代》課程內容與剪裁規劃書 v4（2027-01-02）](參考資料/2027-01-02-v4-curriculum-and-pruning-plan.md) — 已同步至 Notion（含完整子頁面，由淺到深四階操作情境與三層剪裁方案）
+- [《後軟體時代》課程內容與剪裁規劃書 v4.1 定案版（2027-01-02）](參考資料/2027-01-02-v4-curriculum-and-pruning-plan.md) — 已同步至 Notion（含完整子頁面；150 分鐘主版、生生有 token 獨立登入、架構示範＋自由發揮、InteractionOffice 上半場逛展＋下半場點菜 QA）
 
 ## 給接手 Agent 的說明
 
